@@ -5,6 +5,7 @@ import OptimisticUpdateUi from "./components/OptimisticUpdateUi";
 // import InfiniteQuery from "./components/InfiniteQuery";
 // import Mutation from "./components/Mutation";
 import QueryClientWrapper from "./components/QueryClient";
+import SuspenseQueries from "./components/SuspenseQueries";
 // import PersistQueryClientWrapper from "./components/PersistQueryClientWrapper";
 // import TestOfflineComponent from "./components/TestOfflineComponent";
 // import StatusAndIsFetching from "./components/StatusAndIsFetching";
@@ -12,7 +13,7 @@ import QueryClientWrapper from "./components/QueryClient";
 function App() {
   return (
     <QueryClientWrapper>
-      <CancelQueries />
+      <SuspenseQueries />
     </QueryClientWrapper>
   );
 }

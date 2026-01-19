@@ -18,8 +18,8 @@ const CancelQueries = () => {
   const queryClient = useQueryClient();
   const handleCancelQuery = () => {
     console.log("点击来");
-
-    queryClient.cancelQueries({ queryKey: ["search"] });
+    queryClient.removeQueries({ queryKey: ["search"], type: "active" });
+    // queryClient.cancelQueries({ queryKey: ["search"] });
   };
 
   return (

@@ -54,6 +54,44 @@ app.get("/search", async (req, res) => {
   });
 });
 
+app.get("/search1", async (req, res) => {
+  const keyword = req.query.keyword || "";
+  const page = req.query.page || 1;
+
+  await delay(2000); // 模拟延迟
+
+  // throw new Error("模拟服务器错误");
+
+  res.json({
+    message: "搜索成功",
+    keyword: keyword,
+    page: parseInt(page),
+    results: [
+      { id: 1, title: "结果1" },
+      { id: 2, title: "结果2" },
+    ],
+  });
+});
+
+app.get("/search2", async (req, res) => {
+  const keyword = req.query.keyword || "";
+  const page = req.query.page || 1;
+
+  await delay(2000); // 模拟延迟
+
+  // throw new Error("模拟服务器错误");
+
+  res.json({
+    message: "搜索成功",
+    keyword: keyword,
+    page: parseInt(page),
+    results: [
+      { id: 1, title: "结果1" },
+      { id: 2, title: "结果2" },
+    ],
+  });
+});
+
 app.put("/update/:userId", (req, res) => {
   const userId = parseInt(req.params.userId);
 
